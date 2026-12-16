@@ -1,6 +1,6 @@
 # Loyal Motors
 
-> Independent used car dealer in Downtown Bellevue, WA. 38 road-tested used cars, free CARFAX on every car, financing for all credit (including bad credit, no credit, first-time buyers), trade-ins, extended warranty and GAP. English and Spanish.
+> Independent used car dealer in Downtown Bellevue, WA. 38 road-tested used cars, free CARFAX on every car, financing for all credit (including bad credit, no credit, first-time buyers), trade-ins, extended warranty and GAP.
 
 - Address: 214 111th Ave NE, Bellevue, WA 98004
 - Phone/text: (425) 407-8888
@@ -20,7 +20,6 @@
 - [2017 Honda HR-V EX](https://www.loyalmotorsllc.com/inventory/used-2017-honda-hr-v-ex-705934/): $11,495, 122,966 mi, AWD
 - [2017 Mercedes-Benz GLC GLC 300 4MATIC](https://www.loyalmotorsllc.com/inventory/used-2017-mercedes-benz-glc-glc-300-4matic-213105/): $11,750, 118,279 mi, AWD
 - [2016 Mini Hardtop 2 Door Cooper](https://www.loyalmotorsllc.com/inventory/used-2016-mini-hardtop-2-door-cooper-d14855/): $6,995, 89,000 mi, FWD
-- [2016 Nissan Murano Platinum](https://www.loyalmotorsllc.com/inventory/used-2016-nissan-murano-platinum-142963/): call for price, 106,325 mi, AWD
 - [2016 Toyota 4Runner Limited](https://www.loyalmotorsllc.com/inventory/used-2016-toyota-4runner-limited-338130/): $20,495, 181,173 mi, AWD
 - [2015 Audi Q5 3.0 quattro TDI Premium Plus](https://www.loyalmotorsllc.com/inventory/used-2015-audi-q5-3-0-quattro-tdi-premium-plus-125283/): $9,995, 120,310 mi, AWD
 - [2015 Audi S5 3.0T quattro Premium Plus](https://www.loyalmotorsllc.com/inventory/used-2015-audi-s5-3-0t-quattro-premium-plus-005057/): $10,995, 129,287 mi, AWD
@@ -40,14 +39,15 @@
 - [2013 Volkswagen Jetta](https://www.loyalmotorsllc.com/inventory/used-2013-volkswagen-jetta-353337/): $4,495, 115,515 mi, FWD
 - [2012 Chevrolet Volt](https://www.loyalmotorsllc.com/inventory/used-2012-chevrolet-volt-117214/): $4,995, 162,076 mi, FWD
 - [2010 Lexus RX 450h](https://www.loyalmotorsllc.com/inventory/used-2010-lexus-rx-450h-016490/): $5,470, 213,028 mi, AWD
+- [2007 Mercedes-Benz E-Class E 350](https://www.loyalmotorsllc.com/inventory/used-2007-mercedes-benz-e-class-e-350-172735/): $6,995, 116,594 mi, RWD
+- [2005 Mercedes-Benz S-Class S 500](https://www.loyalmotorsllc.com/inventory/used-2005-mercedes-benz-s-class-s-500-448064/): $4,995, 139,773 mi, RWD
+- [2016 Nissan Murano Platinum](https://www.loyalmotorsllc.com/inventory/used-2016-nissan-murano-platinum-142963/): call for price, 106,325 mi, AWD
 - [2009 Toyota Prius](https://www.loyalmotorsllc.com/inventory/used-2009-toyota-prius-512307/): call for price, 187,465 mi, FWD
 - [2008 Mercedes-Benz E-Class E 350](https://www.loyalmotorsllc.com/inventory/used-2008-mercedes-benz-e-class-e-350-222677/): call for price, 169,571 mi, RWD
-- [2007 Mercedes-Benz E-Class E 350](https://www.loyalmotorsllc.com/inventory/used-2007-mercedes-benz-e-class-e-350-172735/): $6,995, 116,594 mi, RWD
 - [2006 Acura TSX](https://www.loyalmotorsllc.com/inventory/used-2006-acura-tsx-024648/): call for price, FWD
 - [2006 Toyota Sienna](https://www.loyalmotorsllc.com/inventory/used-2006-toyota-sienna-495415/): call for price, 259,328 mi, FWD
 - [2005 Honda Odyssey EX](https://www.loyalmotorsllc.com/inventory/used-2005-honda-odyssey-ex-044395/): $2,995, 265,313 mi, FWD
 - [2005 Mercedes-Benz E-Class E 320](https://www.loyalmotorsllc.com/inventory/used-2005-mercedes-benz-e-class-e-320-645497/): call for price, 234,485 mi, RWD
-- [2005 Mercedes-Benz S-Class S 500](https://www.loyalmotorsllc.com/inventory/used-2005-mercedes-benz-s-class-s-500-448064/): $4,995, 139,773 mi, RWD
 
 ## FAQ
 ### Do you offer financing for bad credit or no credit?
@@ -69,10 +69,7 @@ Ask us about any factory warranty a car still has. We also offer several extende
 Yes. The listed price is the price. Sales tax, title, license and a dealer documentary fee are added as required by Washington law; we show them up front before you sign anything.
 
 ### Where are you located?
-We are at 214 111th Ave NE in Downtown Bellevue, WA 98004, a few minutes from I-405, SR-520 and I-90. Customers come to us from Seattle, Kirkland, Redmond, Renton, Issaquah and across the Eastside.
-
-### ¿Hablan español?
-Sí. Nuestro equipo habla inglés y español. Llámenos o envíenos un mensaje de texto al (425) 407-8888.
+We are at 214 111th Ave NE in Downtown Bellevue, WA 98004, a few minutes from I-405, SR-520 and I-90.
 
 ### Can I buy a car if I live out of state?
 Yes. We can help with paperwork, temporary permits and shipping options for out-of-state buyers. Call or text us to get started.
